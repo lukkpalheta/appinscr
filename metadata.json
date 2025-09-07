@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Formulário de Inscrição Multi-etapas",
+  "description": "Um aplicativo web moderno para um processo de inscrição passo a passo, incluindo coleta de dados do usuário, pagamento via QR code PIX e compartilhamento de comprovante.",
+  "requestFramePermissions": []
+}
